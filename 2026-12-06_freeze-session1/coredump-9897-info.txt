@@ -1,0 +1,39 @@
+           PID: 9897 (dota2)
+           TID: 9897 (dota2)
+           UID: 1000 (muhammad)
+           GID: 1000 (muhammad)
+        Signal: 11 (SEGV) si_code: SEGV_MAPERR
+     Timestamp: Sun 2026-12-06 06:20:14 +06 (3min 55s ago)
+  Command Line: $'/home/muhammad/.local/share/Steam/steamapps/common/dota 2 beta/game/bin/linuxsteamrt64/dota2' +@panorama_min_comp_layer_dimension 0 -prewarm_panorama
+    Executable: /home/muhammad/.local/share/Steam/steamapps/common/dota 2 beta/game/bin/linuxsteamrt64/dota2
+ Control Group: /user.slice/user-1000.slice/user@1000.service/app.slice/app-steam-app570-9794.scope
+          Unit: user@1000.service
+     User Unit: app-steam-app570-9794.scope
+         Slice: user-1000.slice
+     Owner UID: 1000 (muhammad)
+      Hostname: MuhammadLinux
+       Storage: /var/lib/systemd/coredump/core.dota2.1000.739eaaf7e6544c03905b28b19ae18a9b.9897.1796516414000000.zst (present)
+  Size on Disk: 1G
+       Message: Process 9897 (dota2) of user 1000 dumped core.
+                
+                Stack trace of thread 9897:
+                #0  0x00007f3b27cc305d _V_strncmp (libtier0.so + 0x2c305d)
+                #1  0x00007f3a9a80ff46 n/a (libpanorama.so + 0x20ff46)
+                #2  0x00007f3a9a81db00 n/a (libpanorama.so + 0x21db00)
+                #3  0x00007f3a9a81e7a4 n/a (libpanorama.so + 0x21e7a4)
+                #4  0x00007f3b26998b86 n/a (libengine2.so + 0x598b86)
+                #5  0x00007f3aa1f3561a n/a (libclient.so + 0x493561a)
+                #6  0x00007f3b26742ce2 n/a (libengine2.so + 0x342ce2)
+                #7  0x00007f3b26741692 n/a (libengine2.so + 0x341692)
+                #8  0x00007f3b26756ebe n/a (libengine2.so + 0x356ebe)
+                #9  0x00007f3b2672866c n/a (libengine2.so + 0x32866c)
+                #10 0x00007f3b267290b5 n/a (libengine2.so + 0x3290b5)
+                #11 0x00007f3b2670c5e0 n/a (libengine2.so + 0x30c5e0)
+                #12 0x00007f3b2671ffa1 n/a (libengine2.so + 0x31ffa1)
+                #13 0x00007f3b2672032c Source2Main (libengine2.so + 0x32032c)
+                #14 0x00005647254ab6d0 n/a (dota2 + 0xb6d0)
+                #15 0x00005647254ac7b6 n/a (dota2 + 0xc7b6)
+                #16 0x00007f3b2a027d0e n/a (/run/host/usr/lib/libc.so.6 + 0x27d0e)
+                #17 0x00007ffefc747a0a n/a (n/a + 0x0)
+                #18 0x2e2f64616d6d6168 n/a (n/a + 0x0)
+                ELF object binary architecture: AMD x86-64

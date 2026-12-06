@@ -1,0 +1,7 @@
+=== 2026-12-06 06:24:07.763 process change ===
+22488 /home/muhammad/.local/share/Steam/steamapps/common/dota 2 beta/game/bin/linuxsteamrt64/dota2 +@panorama_min_comp_layer_dimension 0 -prewarm_panorama
+=== 2026-12-06 06:24:23.040 process change ===
+22488 /home/muhammad/.local/share/Steam/steamapps/common/dota 2 beta/game/bin/linuxsteamrt64/dota2 +@panorama_min_comp_layer_dimension 0 -prewarm_panorama
+23343 gdb -batch -nx -ex set pagination off -ex info registers -ex x/3i $pc /home/muhammad/.local/share/Steam/steamapps/common/dota 2 beta/game/bin/linuxsteamrt64/dota2 -c /var/tmp/coredump-TaguYP
+=== 2026-12-06 06:24:24.090 process change ===
+22488 /home/muhammad/.local/share/Steam/steamapps/common/dota 2 beta/game/bin/linuxsteamrt64/dota2 +@panorama_min_comp_layer_dimension 0 -prewarm_panorama
